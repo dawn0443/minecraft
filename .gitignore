@@ -8,3 +8,5 @@ __pycache__/
 
 # 忽略整个 test 文件夹及其内部的所有子文件和子文件夹
 test/
+*.mid
+*.png

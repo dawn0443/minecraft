@@ -50,7 +50,7 @@ CONFIG = {
     "START_Z": 200.0,  
     "CANVAS_OFFSET": (65.0, 0.0, 170.0),             
     
-    "MIDI_FILE": "12.mid",          
+    "MIDI_FILE": "11.mid",          
 }
 
 ID_TO_NAME = {
