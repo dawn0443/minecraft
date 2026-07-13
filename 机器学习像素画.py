@@ -43,7 +43,7 @@ CONFIG = {
     # 在上述锚点绑定的基础上，实际生成钢琴琴键时允许额外叠加的微调偏移
     "PIANO_OFFSET": (-8.0, 40.0, 0.0), 
     
-    "IMAGE_PATH": "13.jpg",         
+    "IMAGE_PATH": "12.png",         
     
     "MAX_WIDTH": 420,              
     "CANVAS_Y": 4.0,               
@@ -307,7 +307,7 @@ def process_pixel_layer(layer_pixels, layer_notes, tick_commands, pre_launch_tim
         cmd_summon = (
             f"summon armor_stand {sx:.5f} {sy:.5f} {sz:.5f} "
             f"{{Invisible:1b,Marker:1b,NoGravity:1b,Tags:[\"{unique_tag}\"],"
-            f"Passengers:[{{id:\"falling_block\",Block:\"{b_name}\",Data:{b_data},Time:1,DropItem:0b,Tags:[\"{unique_tag}\"]}}]}}"
+            f"Passengers:[{{id:\"falling_block\",Block:\"{b_name}\",Data:{b_data},Time:-200000000,DropItem:0b,Tags:[\"{unique_tag}\"]}}]}}"
         )
         tick_commands[launch_frame].append(cmd_summon)
         
